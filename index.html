@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>🛡️ PhishGuard</h2>
+        <span>Phishing Awareness</span>
+    </nav>
+
+    <div class="container">
+
+        <div class="hero">
+            <h1>Phishing Detection Tool</h1>
+            <p>Check a suspicious URL for common phishing warning signs.</p>
+        </div>
+
+        <div class="card">
+            <h2>🔍 Check URL</h2>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Enter a URL, e.g. https://example.com"
+            >
+
+            <button onclick="checkURL()">Check URL</button>
+
+            <div id="result"></div>
+        </div>
+
+        <div class="tips">
+
+            <h2>⚠️ Phishing Safety Tips</h2>
+
+            <div class="tip">
+                <h3>1. Check the Domain</h3>
+                <p>Look carefully at the website domain before entering information.</p>
+            </div>
+
+            <div class="tip">
+                <h3>2. Be Careful With Urgent Messages</h3>
+                <p>Messages asking you to act immediately can be suspicious.</p>
+            </div>
+
+            <div class="tip">
+                <h3>3. Never Share OTPs</h3>
+                <p>Never share your OTP, password, or banking PIN with anyone.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>PhishGuard © 2026 | Cybersecurity Awareness Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
